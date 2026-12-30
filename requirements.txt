@@ -2,6 +2,6 @@ fastapi
 uvicorn
 chromadb
 google-genai
-pypdf
+PyPDF2
 python-multipart
 python-dotenv
